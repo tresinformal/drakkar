@@ -1,7 +1,7 @@
 # Contributing to tresinformal/drakkar
 
 Please also visit the [FAQ](https://github.com/tresinformal/drakkar/blob/master/faq.md) if you don't find the information you want here!
-Also read the [code of conduct](https://github.com/tresinformal/drakkar/blob/master/code_of_conduct.md). 
+Also read the [code of conduct](https://github.com/tresinformal/drakkar/blob/master/CODE_OF_CONDUCT.md). 
 
 ## Joining the team
 

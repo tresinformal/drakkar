@@ -59,3 +59,8 @@ game_on_gha
 .DS_Store
 CMakeLists.txt.user
 vcpkg/
+
+# Zensical website: the build, and the images copied by scripts/copy_images_to_website.sh
+site/
+docs/pics/
+docs/resources/

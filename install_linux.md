@@ -16,8 +16,6 @@ sudo apt-get install -qq \
   sloccount
 ```
 
- * Tip: peek at [.travis.yml](.travis.yml) which libraries are installed!
-
 Also do
 
 ```

@@ -13,15 +13,15 @@ in all three cases. Here is a zoom-in off all three cases.
 
 The SFML version:
 
-![](sfml_version_zoom.png)
+![](resources/sfml_version_zoom.png)
 
 The Qt version:
 
-![](qt_maintenance_tool_1_zoom.png)
+![](resources/qt_maintenance_tool_1_zoom.png)
 
 The Qt tool version:
 
-![](qt_maintenance_tool_2_zoom.png)
+![](resources/qt_maintenance_tool_2_zoom.png)
 
 Look how nice they match :-)
 
@@ -44,7 +44,7 @@ Here, you will need to check two boxes:
    [https://www.sfml-dev.org/download/sfml/2.5.0/](https://www.sfml-dev.org/download/sfml/2.5.0/)
  * Pick the MinGW version you have installed and download the zip
 
-![](sfml_version_annotated.png)
+![](resources/sfml_version_annotated.png)
 
  * Unpack the zip, it will create a folder called `SFML-2.X.Y` (where X and Y are version numbers)
  * Rename that folder to `sfml`

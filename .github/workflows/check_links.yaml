@@ -16,6 +16,9 @@ jobs:
     steps:
       - uses: actions/checkout@v2
 
+      - name: Copy the images to the website, as its pages link to these
+        run: ./scripts/copy_images_to_website.sh
+
       - uses: lycheeverse/lychee-action@v1.2.0
         with:
           fail: true

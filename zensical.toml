@@ -1,0 +1,81 @@
+[project]
+site_name = "Drakkar"
+site_description = "A game in which red, green and blue dragons chase and eat each other"
+site_url = "https://tresinformal.github.io/drakkar/"
+repo_url = "https://github.com/tresinformal/drakkar"
+repo_name = "tresinformal/drakkar"
+extra_css = ["stylesheets/theme.css"]
+nav = [
+  { "Home" = "index.md" },
+  { "How to play" = "how_to_play.md" },
+  { "Screenshots" = "screenshots.md" },
+  { "Install" = [
+    { "Overview" = "install.md" },
+    { "Linux" = "install_linux.md" },
+    { "Mac" = "install_mac.md" },
+    { "Windows" = "install_windows.md" },
+    { "Windows, using CMake" = "install_with_cmake_and_vcpkg.md" },
+  ]},
+  { "FAQ" = "faq.md" },
+  { "Misc" = [
+    { "Code of conduct" = "code_of_conduct.md" },
+    { "Contributing" = "contributing.md" },
+    { "Game design" = "game_design.md" },
+    { "Roadmap" = "roadmap.md" },
+    { "Test-driven development" = "how_to_tdd.md" },
+  ]},
+]
+
+[project.theme]
+language = "en"
+logo = "resources/marjon_the_dragon.png"
+favicon = "favicon.png"
+features = [
+  "content.code.copy",
+  "navigation.footer",
+  "navigation.tabs",
+  "navigation.top",
+  "search.highlight",
+]
+
+# One theme per dragon.
+# The button at the top of the page switches to the dragon that beats it
+[[project.theme.palette]]
+scheme = "slate"
+primary = "red"
+accent = "red"
+toggle.icon = "lucide/flame"
+toggle.name = "Switch to the blue dragon"
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "blue"
+accent = "blue"
+toggle.icon = "lucide/flame"
+toggle.name = "Switch to the green dragon"
+
+[[project.theme.palette]]
+scheme = "slate"
+primary = "green"
+accent = "green"
+toggle.icon = "lucide/flame"
+toggle.name = "Switch to the red dragon"
+
+[project.markdown_extensions]
+attr_list = {}
+md_in_html = {}
+tables = {}
+toc.permalink = "#"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+
+# Pages of which the text is stored elsewhere in the repository
+[project.markdown_extensions.pymdownx.snippets]
+base_path = ["."]
+check_paths = true
+
+[[project.markdown_extensions.pymdownx.superfences.custom_fences]]
+name = "mermaid"
+class = "mermaid"
+format = "pymdownx.superfences.fence_code_format"
