@@ -1,0 +1,49 @@
+/* The colors of the dragons */
+:root {
+  --dragon-red: #ff4b3e;
+  --dragon-green: #35c759;
+  --dragon-blue: #4d8dff;
+}
+
+.md-typeset img.hero {
+  display: block;
+  width: 100%;
+  height: 20rem;
+  object-fit: cover;
+  object-position: center 20%;
+  border-radius: 0.4rem;
+}
+
+.dragons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 2rem 0;
+  text-align: center;
+}
+
+.dragon p {
+  margin: 0;
+}
+
+/* The dragon from the game, in the color of the player */
+.dragon::before {
+  content: "";
+  display: block;
+  height: 6rem;
+  margin-bottom: 0.6rem;
+  background: currentcolor;
+  mask: url("../resources/marjon_the_dragon.png") center / contain no-repeat;
+}
+
+.dragon.red {
+  color: var(--dragon-red);
+}
+
+.dragon.green {
+  color: var(--dragon-green);
+}
+
+.dragon.blue {
+  color: var(--dragon-blue);
+}

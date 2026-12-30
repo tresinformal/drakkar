@@ -1,0 +1,1 @@
+--8<-- "doc/game_design.md"
