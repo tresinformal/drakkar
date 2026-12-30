@@ -1,6 +1,6 @@
 # FAQ
 
-Questions about the team are answered at the website of tresinformal:
+Questions about the team are answered at the website of [tresinformal](https://tresinformal.github.io/tresinformal/):
 
  * [Frequently asked questions](https://tresinformal.github.io/tresinformal/faq/)
  * [Join the team](https://tresinformal.github.io/tresinformal/join/)
