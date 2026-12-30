@@ -9,5 +9,6 @@
 set -e
 
 mkdir -p docs/pics docs/resources
-cp pics/*.png docs/pics/
+# Only the screenshots of the game, of which the filenames are dates
+cp pics/20*.png docs/pics/
 cp resources/*.png docs/resources/

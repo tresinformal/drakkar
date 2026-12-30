@@ -32,7 +32,7 @@ Website: [https://tresinformal.github.io/drakkar/](https://tresinformal.github.i
  * Where:
     * In Uppsala: Uppsala Makerspace, Ekeby Bruk 6M, [https://www.uppsalamakerspace.se/](https://www.uppsalamakerspace.se/)
     * In Groningen: Franjo's Fancy Coffee Room
-    * On Discord, see [FAQ](faq.md)
+    * On Discord, see [the tresinformal FAQ](https://tresinformal.github.io/tresinformal/faq/#how-is-discord-used)
 
 We follow this timetable:
 

@@ -35,8 +35,8 @@ what we are working towards, the [roadmap](roadmap.md) how to get there.
 
 ## Who makes this?
 
-Drakkar is made by tresinformal, a team that develops a video game
+Drakkar is made by [tresinformal](https://tresinformal.github.io/tresinformal/), a team that develops a video game
 informally and professionally. It is written in C++, using SFML,
 and is [free and open source](https://github.com/tresinformal/drakkar/blob/master/LICENSE).
 
-You do not need to know C++ to join: see the [FAQ](faq.md).
+You do not need to know C++ to join: see [Join the team](https://tresinformal.github.io/tresinformal/join/).
